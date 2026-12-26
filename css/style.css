@@ -595,3 +595,8 @@ button { cursor: pointer; }
 .bang-loc select { width: 100%; min-height: 46px; padding: .3rem .6rem; border: 1.5px solid #9db6d8; border-radius: 8px; background: var(--giay); color: var(--muc); font: inherit; font-size: 1rem; }
 .bang-loc .bo { margin-top: .5rem; padding: .4rem 0; border: 0; background: none; color: var(--xanh); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
 @media (prefers-reduced-motion: reduce) { .bang-loc[open] { animation: none; } }
+/* Ảnh cửa hàng ở cuối trang chủ, màn hình hẹp: lấy trọn bảng hiệu từ logo tới hàng chữ Sỉ & lẻ */
+@media (max-width: 900px) {
+  .cua-hang .luoi { gap: 1.5rem; }
+  .cua-hang img { height: auto; max-width: 560px; aspect-ratio: 630 / 462; object-position: 50% 0; border-radius: 10px; }
+}
