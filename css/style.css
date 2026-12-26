@@ -598,11 +598,9 @@ button { cursor: pointer; }
 .ch-hinh img { position: relative; width: auto; height: 400px; }
 @media (max-width: 760px) {
   .cua-hang .luoi { grid-template-columns: minmax(0, 1fr); gap: 0; }
-  .ch-chu { padding-block: 1.75rem .5rem; }
+  .ch-chu { padding-block: 1.75rem; }
   .ch-chu ul { gap: .75rem; margin: 1rem 0 1.15rem; }
   .ch-chu li p { font-size: .9375rem; line-height: 1.5; }
   .ch-chu li b { font-size: 1rem; }
-  .ch-hinh { padding-top: 1.25rem; }
-  .ch-hinh::before { width: 340px; }
-  .ch-hinh img { height: 270px; }
+  .ch-hinh { display: none; }
 }
